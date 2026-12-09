@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+venv_linux/
+.venv/
+env/
+ENV/
+
+# Testing & caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Environment variables
+.env
+.env.*
+
+# Gradio & runtime outputs
+.gradio/
+flagged/
+ad_audit_*.json
+neural_ad_audit_*.json
+
+# Model weights & checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.onnx
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
